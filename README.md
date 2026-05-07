@@ -3,7 +3,7 @@
 [![downloads]](https://www.npmjs.com/package/ip-address)
 [![npm]](https://www.npmjs.com/package/ip-address)
 
-[codecov]: https://codecov.io/github/beaugunderson/ip-address/coverage.svg?branch=master
+[codecov]: https://codecov.io/github/beaugunderson/nesgesfinanceip-address/coverage.svg?branch=master
 [downloads]: https://img.shields.io/npm/dm/ip-address.svg
 [npm]: https://img.shields.io/npm/v/ip-address.svg
 
